@@ -1,0 +1,71 @@
+{
+  "gb_cv_r2_mean": 0.9807325247418645,
+  "gb_cv_r2_std": 0.00713044911877311,
+  "gb_cv_mape_mean": 14.84012561798925,
+  "gb_train_r2": 0.9992051671210599,
+  "gb_train_mape": 9.534316127446656,
+  "lr_cv_r2_mean": 0.6146772420725682,
+  "lr_cv_mape_mean": 500.6770790893363,
+  "component_r2s": {
+    "equipment_capex_m": 0.9971067196656438,
+    "facility_capex_m": 0.9964432450517543,
+    "infrastructure_capex_m": 0.9942962212121834,
+    "installation_capex_m": 0.9909858074084331
+  },
+  "feature_importance": [
+    {
+      "feature": "nameplate_capacity_mw",
+      "importance": 0.45268434943404084
+    },
+    {
+      "feature": "skills_availability_score",
+      "importance": 0.1155428147183016
+    },
+    {
+      "feature": "humidity_sensitivity",
+      "importance": 0.1027403066977734
+    },
+    {
+      "feature": "water_tds_ppm",
+      "importance": 0.07512288441344311
+    },
+    {
+      "feature": "technology_id",
+      "importance": 0.06303339526965163
+    },
+    {
+      "feature": "infrastructure_premium",
+      "importance": 0.06296514794209049
+    },
+    {
+      "feature": "grid_reliability_pct",
+      "importance": 0.05537168172695699
+    },
+    {
+      "feature": "cost_of_capital_pct",
+      "importance": 0.04724762480081553
+    },
+    {
+      "feature": "process_complexity",
+      "importance": 0.01783850287874551
+    },
+    {
+      "feature": "cleanroom_iso_class",
+      "importance": 0.007453292118180776
+    }
+  ],
+  "n_train": 2520,
+  "feature_cols": [
+    "technology_id",
+    "nameplate_capacity_mw",
+    "process_complexity",
+    "cleanroom_iso_class",
+    "grid_reliability_pct",
+    "water_tds_ppm",
+    "infrastructure_premium",
+    "skills_availability_score",
+    "cost_of_capital_pct",
+    "humidity_sensitivity"
+  ],
+  "target_col": "total_capex_usd_m"
+}
