@@ -2,11 +2,6 @@
 
 ### An AI Decision Support System for Localising Solar Cell Manufacturing in Sub-Saharan Africa
 
-**Solar Innovators Research Fellowship (SIRF) — Cohort 1 · Group 2: Manufacturing Feasibility**
-
-Authors: **Oghenefegor Favour Ugbine · Ibrahim Abubakar Adama · Vandi Jusu**
-Supervisor: **Dr. Nora Baaalla** · In collaboration with **RETTI Energy Group (2026)**
-
 ---
 
 ## 📌 What is this?
