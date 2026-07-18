@@ -680,6 +680,7 @@ def tab_sources():
 app=dash.Dash(__name__,
     external_stylesheets=[dbc.themes.DARKLY,dbc.icons.FONT_AWESOME],
     suppress_callback_exceptions=True,title="SolarDSS-Africa | SIRF Group 2")
+server = app.server  # exposed for gunicorn / cloud hosting
 
 def build_layout():
     header=html.Div([dbc.Row([
@@ -930,4 +931,6 @@ if __name__=="__main__":
     print(f"\n  ML Model : {'READY' if MODEL_READY else 'NOT LOADED — run train_model.py'}")
     print(f"  Dataset  : {'READY ('+str(len(df_data))+' samples)' if DATA_READY else 'NOT LOADED — run data_loader.py'}")
     print("\n  Open browser at  http://127.0.0.1:8050\n")
-    app.run(debug=False,port=8050,host="127.0.0.1")
+    import os
+    port = int(os.environ.get("PORT", 8050))
+    app.run(debug=False, port=port, host="0.0.0.0")
