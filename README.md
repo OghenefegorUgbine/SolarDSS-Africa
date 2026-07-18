@@ -2,6 +2,23 @@
 
 ### An AI Decision Support System for Localising Solar Cell Manufacturing in Sub-Saharan Africa
 
+**Solar Innovators Research Fellowship (SIRF) — Cohort 1 · Group 2: Manufacturing Feasibility**
+
+Authors: **Oghenefegor Favour Ugbine · Ibrahim Abubakar Adama · Vandi Jusu**
+Supervisor: **Dr. Nora Baaalla** · In collaboration with **RETTI Energy Group (2026)**
+
+---
+
+## 🚀 Launch the Live Dashboard
+
+### 👉 **[Click here to open SolarDSS-Africa](https://solardss-africa.onrender.com)** 👈
+
+**https://solardss-africa.onrender.com**
+
+No installation needed — just click the link and use it in your browser.
+
+> ⏳ **Please be patient on the first open.** The free host puts the app to sleep after a period of inactivity, so the very first load may take **30–60 seconds** to wake up. After that it is fast. If the page looks blank at first, wait a moment and refresh.
+
 ---
 
 ## 📌 What is this?
@@ -28,11 +45,11 @@ The dashboard is a [Dash](https://dash.plotly.com/) web app with **9 interactive
 
 🌍 Overview · ⚡ Technologies · 🎯 MCDA Engine · 💰 CAPEX Predictor · 🏭 Infrastructure · 📊 Sensitivity · 🔧 Equipment · 📂 Dataset · 📚 Data Sources
 
-Once running, open your browser at **http://127.0.0.1:8050**
+**The easiest way to use it is the live link above.** The instructions below are only for running it on your own computer.
 
 ---
 
-## 🚀 Quick Start
+## 💻 Running it on your own computer (optional)
 
 You need **Python 3.9+** (Anaconda recommended).
 
@@ -102,6 +119,8 @@ SolarDSS_Africa_v3/
 │   └── model_metrics.json              # Saved accuracy metrics
 │
 ├── requirements.txt           # Python dependencies
+├── Procfile                   # Tells the cloud host how to start the app
+├── runtime.txt                # Python version for the cloud host
 └── README.md                  # This file
 ```
 
@@ -135,6 +154,7 @@ Gradient Boosting is used because the true cost structure is **non-linear and mu
 - **scikit-learn** (Gradient Boosting model)
 - **pandas** / **NumPy** / **SciPy** (data + Monte-Carlo engine)
 - **openpyxl** (cited Excel database)
+- **gunicorn** + **Render** (live cloud hosting)
 
 ---
 
